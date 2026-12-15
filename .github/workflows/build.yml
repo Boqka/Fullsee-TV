@@ -18,7 +18,7 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip -q "Fullsee-TV-source-ready-for-build.zip" -d .
+          unzip -q "Fullsee-TV-fixed.zip" -d .
       
       - name: Setup Java
         uses: actions/setup-java@v4
